@@ -1,5 +1,3 @@
-# v40-toucans-team-10 wiki
-
 ## 🗓 project duration
 2022.08.01 ~ 2022.09.11 (6weeks)
 
